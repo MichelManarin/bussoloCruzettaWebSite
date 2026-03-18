@@ -1,0 +1,17 @@
+export { cn } from "./utils";
+export {
+  SITE,
+  NAV_LINKS,
+  WHATSAPP_LINK,
+  CTA_AGENDAR,
+  HERO_HEADLINE,
+  HERO_DESCRIPTION,
+  AREAS_SECTION,
+  QUEM_SOMOS,
+  TESTIMONIALS,
+  INSTAGRAM,
+  YOUTUBE,
+  FACEBOOK,
+  FOOTER,
+  FOOTER_CREDITS,
+} from "./constants";
