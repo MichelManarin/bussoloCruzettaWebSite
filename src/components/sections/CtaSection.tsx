@@ -18,23 +18,20 @@ export function CtaSection() {
   return (
     <section
       id="contato"
-      className="border-y border-white/[0.08] bg-[#0d0b09] px-4 py-16 sm:px-6"
+      className="border-t border-black/[0.06] bg-[var(--bg-soft)] px-4 py-16 sm:px-6"
     >
       <div className="mx-auto max-w-4xl">
-        <div className="group relative overflow-hidden rounded-2xl border border-white/[0.1] bg-gradient-to-br from-[#1a1714] via-[#161412] to-[#1a1714] px-6 py-10 shadow-[0_8px_40px_rgba(0,0,0,0.4),0_0_0_1px_rgba(217,183,111,0.06)] sm:flex sm:items-center sm:justify-between sm:gap-12 sm:px-10 sm:py-12">
-          {/* Faixa dourada lateral */}
-          <div className="absolute left-0 top-0 h-full w-1 bg-gradient-to-b from-transparent via-[var(--gold)]/40 to-transparent sm:w-1.5" aria-hidden />
-          {/* Brilho sutil no canto */}
-          <div className="pointer-events-none absolute -right-20 -top-20 h-40 w-40 rounded-full bg-[var(--gold)]/8 blur-3xl" aria-hidden />
+        <div className="group relative overflow-hidden rounded-2xl border border-black/[0.06] bg-white px-6 py-10 shadow-sm sm:flex sm:items-center sm:justify-between sm:gap-12 sm:px-10 sm:py-12">
+          <div className="absolute left-0 top-0 h-full w-1 bg-[var(--gold)]/40 sm:w-1.5" aria-hidden />
 
           <div className="relative min-w-0 flex-1">
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--gold-strong)]/90">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--gold-strong)]">
               Instagram
             </p>
-            <h2 className="mt-2 text-2xl font-bold tracking-tight text-white sm:text-3xl">
+            <h2 className="mt-2 text-2xl font-bold tracking-tight text-neutral-900 sm:text-3xl">
               {INSTAGRAM.title}
             </h2>
-            <p className="mt-3 text-sm leading-relaxed text-white/75 sm:text-base">
+            <p className="mt-3 text-sm leading-relaxed text-neutral-600 sm:text-base">
               {INSTAGRAM.descriptionBefore}
               <strong className="font-semibold text-[var(--gold-strong)]">
                 {INSTAGRAM.handle}
@@ -42,13 +39,13 @@ export function CtaSection() {
               {INSTAGRAM.descriptionAfter}
             </p>
             <div className="mt-4 flex flex-wrap gap-2">
-              <span className="rounded-full border border-[var(--gold)]/25 bg-[var(--gold)]/10 px-3 py-1 text-xs font-medium text-[var(--gold-strong)]/95">
+              <span className="rounded-full border border-[var(--gold)]/30 bg-[var(--gold)]/10 px-3 py-1 text-xs font-medium text-[var(--gold-strong)]">
                 Vídeos
               </span>
-              <span className="rounded-full border border-[var(--gold)]/25 bg-[var(--gold)]/10 px-3 py-1 text-xs font-medium text-[var(--gold-strong)]/95">
+              <span className="rounded-full border border-[var(--gold)]/30 bg-[var(--gold)]/10 px-3 py-1 text-xs font-medium text-[var(--gold-strong)]">
                 Dicas
               </span>
-              <span className="rounded-full border border-[var(--gold)]/25 bg-[var(--gold)]/10 px-3 py-1 text-xs font-medium text-[var(--gold-strong)]/95">
+              <span className="rounded-full border border-[var(--gold)]/30 bg-[var(--gold)]/10 px-3 py-1 text-xs font-medium text-[var(--gold-strong)]">
                 Previdência
               </span>
             </div>
@@ -58,13 +55,13 @@ export function CtaSection() {
             href={INSTAGRAM.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="relative mt-8 inline-flex shrink-0 items-center gap-3 rounded-xl bg-gradient-to-b from-[#e8c97b] to-[#cfa95a] px-6 py-4 text-base font-semibold text-[#33250d] shadow-[0_10px_32px_rgba(217,183,111,0.25),0_0_0_1px_rgba(255,255,255,0.1)_inset] transition-all hover:scale-[1.02] hover:opacity-95 hover:shadow-[0_14px 40px_rgba(217,183,111,0.3)] sm:mt-0"
+            className="relative mt-8 inline-flex shrink-0 items-center gap-3 rounded-xl bg-[var(--gold-strong)] px-6 py-4 text-base font-semibold text-white shadow-sm transition-all hover:opacity-90 sm:mt-0"
           >
             <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-white/20">
               <InstagramIcon className="h-5 w-5" />
             </span>
             Ver Instagram
-            <span className="text-[#33250d]" aria-hidden>
+            <span className="text-white" aria-hidden>
               →
             </span>
           </Link>

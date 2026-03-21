@@ -12,7 +12,7 @@ function ContactCard({
   children,
 }: { title: string; children: React.ReactNode }) {
   return (
-    <div className="rounded-2xl border border-white/[0.08] bg-white/[0.03] p-6 md:p-8">
+    <div className="rounded-2xl border border-black/[0.06] bg-white p-6 shadow-sm md:p-8">
       <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-[var(--gold-strong)]">
         {title}
       </h3>
@@ -28,20 +28,20 @@ export default function ContatoPage() {
       <main>
         <section
           id="contato"
-          className="border-b border-white/[0.08] bg-[#0a0a0a] px-6 py-16 md:py-24"
+          className="border-b border-black/[0.06] bg-[var(--bg-soft)] px-6 py-16 md:py-24"
         >
           <div className="mx-auto max-w-3xl text-center">
-            <h1 className="text-3xl font-bold tracking-tight text-white md:text-4xl">
+            <h1 className="text-3xl font-bold tracking-tight text-neutral-900 md:text-4xl">
               Contato
             </h1>
-            <p className="mt-4 text-lg text-white/80">
+            <p className="mt-4 text-lg text-neutral-600">
               Estamos à disposição para atendê-lo. Escolha a melhor forma de falar conosco.
             </p>
           </div>
 
           <div className="mx-auto mt-12 grid max-w-4xl grid-cols-1 gap-6 md:grid-cols-2 md:gap-8">
             <ContactCard title="Endereço">
-              <p className="leading-relaxed text-white/90">
+              <p className="leading-relaxed text-neutral-700">
                 {FOOTER.address}
               </p>
             </ContactCard>
@@ -49,7 +49,7 @@ export default function ContatoPage() {
             <ContactCard title="Telefone e WhatsApp">
               <div className="space-y-3">
                 <p>
-                  <span className="text-white/60">WhatsApp: </span>
+                  <span className="text-neutral-500">WhatsApp: </span>
                   <a
                     href={FOOTER.whatsAppLink}
                     target="_blank"
@@ -60,7 +60,7 @@ export default function ContatoPage() {
                   </a>
                 </p>
                 <p>
-                  <span className="text-white/60">Telefone: </span>
+                  <span className="text-neutral-500">Telefone: </span>
                   <a
                     href={FOOTER.phoneLink}
                     className="font-medium text-[var(--gold-strong)] underline-offset-2 hover:underline"
@@ -77,7 +77,7 @@ export default function ContatoPage() {
               href={FOOTER.whatsAppLink}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full bg-gradient-to-b from-[#e8c97b] to-[#cfa95a] px-6 py-4 text-base font-semibold text-[#33250d] shadow-[0_10px_28px_rgba(217,183,111,0.2)] transition-opacity hover:opacity-95"
+              className="inline-flex items-center gap-2 rounded-full bg-[var(--gold-strong)] px-6 py-4 text-base font-semibold text-white shadow-sm transition-opacity hover:opacity-90"
             >
               Falar no WhatsApp
               <span aria-hidden>→</span>

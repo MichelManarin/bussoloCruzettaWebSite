@@ -37,7 +37,6 @@ export const FOOTER = {
 /** Faixa de créditos abaixo do rodapé (referência do desenvolvedor) */
 export const FOOTER_CREDITS = {
   developedBy: "Manatech",
-  cnpj: "43.314.545/0001-85",
   email: "michelmanarin@gmail.com",
 } as const;
 
@@ -67,6 +66,7 @@ export const AREAS_SECTION = {
   titleHighlight: "ÁREAS DA PREVIDÊNCIA",
   items: [
     { label: "Aposentadoria", icon: "CalendarDays" },
+    { label: "Planejamento previdenciário", icon: "ClipboardDocumentList" },
     { label: "Benefícios por incapacidade", icon: "Heart" },
     { label: "Revisões e recálculos", icon: "DocumentMagnifyingGlass" },
     { label: "Pensão por morte", icon: "UserGroup" },

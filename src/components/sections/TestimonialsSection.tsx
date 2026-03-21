@@ -25,7 +25,7 @@ export function TestimonialsSection() {
   return (
     <section
       id="depoimentos"
-      className="relative overflow-hidden border-y border-neutral-200 bg-[#faf9f7] py-14"
+      className="relative overflow-hidden border-t border-black/[0.06] bg-white py-14"
       aria-label="Depoimentos"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
@@ -43,7 +43,7 @@ export function TestimonialsSection() {
           <div
             className="absolute left-0 top-0 z-10 h-full w-16 pointer-events-none md:w-24"
             style={{
-              background: "linear-gradient(to right, #faf9f7 0%, transparent 100%)",
+              background: "linear-gradient(to right, #ffffff 0%, transparent 100%)",
             }}
             aria-hidden
           />
@@ -55,7 +55,7 @@ export function TestimonialsSection() {
           <div
             className="absolute right-0 top-0 z-10 h-full w-16 pointer-events-none md:w-24"
             style={{
-              background: "linear-gradient(to left, #faf9f7 0%, transparent 100%)",
+              background: "linear-gradient(to left, #ffffff 0%, transparent 100%)",
             }}
             aria-hidden
           />
@@ -66,7 +66,7 @@ export function TestimonialsSection() {
           <div
             className="absolute left-0 top-0 z-10 h-full w-16 pointer-events-none md:w-24"
             style={{
-              background: "linear-gradient(to right, #faf9f7 0%, transparent 100%)",
+              background: "linear-gradient(to right, #ffffff 0%, transparent 100%)",
             }}
             aria-hidden
           />
@@ -78,7 +78,7 @@ export function TestimonialsSection() {
           <div
             className="absolute right-0 top-0 z-10 h-full w-16 pointer-events-none md:w-24"
             style={{
-              background: "linear-gradient(to left, #faf9f7 0%, transparent 100%)",
+              background: "linear-gradient(to left, #ffffff 0%, transparent 100%)",
             }}
             aria-hidden
           />

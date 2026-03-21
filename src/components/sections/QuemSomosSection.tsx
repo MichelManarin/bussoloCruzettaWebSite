@@ -18,10 +18,10 @@ function ProfileBlock({
   imageLeft: boolean;
 }) {
   return (
-    <section className="border-y border-white/[0.08] bg-[#0a0a0a] py-16 md:py-20">
+    <section className="border-y border-black/[0.06] bg-white py-16 md:py-20">
       <div className="mx-auto flex max-w-5xl flex-col gap-10 px-6 md:flex-row md:items-stretch md:gap-14 md:px-10">
         <div
-          className={`relative h-[320px] w-full shrink-0 overflow-hidden rounded-2xl bg-white/5 md:h-auto md:min-h-0 md:w-[min(420px,38%)] md:min-w-[300px] ${
+          className={`relative h-[320px] w-full shrink-0 overflow-hidden rounded-2xl bg-neutral-100 md:h-auto md:min-h-0 md:w-[min(420px,38%)] md:min-w-[300px] ${
             imageLeft ? "md:order-1" : "md:order-2"
           }`}
         >
@@ -37,7 +37,7 @@ function ProfileBlock({
           <h2 className="mb-6 text-2xl font-bold tracking-tight text-[var(--gold-strong)] md:text-3xl">
             {name}
           </h2>
-          <div className="space-y-5 text-white/90">
+          <div className="space-y-5 text-neutral-700">
             {paragraphs.map((paragraph, i) => (
               <p key={i} className="leading-relaxed">
                 {paragraph}

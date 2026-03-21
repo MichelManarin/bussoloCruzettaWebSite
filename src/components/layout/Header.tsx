@@ -38,7 +38,7 @@ export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <header className="relative z-[5] border-b border-white/[0.05] bg-gradient-to-b from-[rgba(15,15,15,0.82)] to-[rgba(10,10,10,0.55)] backdrop-blur-[8px]">
+    <header className="relative z-[5] border-b border-black/[0.06] bg-white/95 backdrop-blur-[8px]">
       <div className="mx-auto flex min-h-[88px] w-full max-w-[1200px] items-center justify-between gap-6 px-8 py-5 lg:px-0 md:py-0">
         <Link
           href="/"
@@ -64,7 +64,7 @@ export function Header() {
             <Link
               key={link.href}
               href={link.href}
-              className="text-[15px] font-normal text-white/90 transition-colors duration-300 hover:text-[var(--gold-strong)]"
+              className="text-[15px] font-normal text-neutral-700 transition-colors duration-300 hover:text-[var(--gold-strong)]"
             >
               {link.label}
             </Link>
@@ -73,9 +73,9 @@ export function Header() {
 
         <a
           href={WHATSAPP_LINK}
-          className="hidden md:inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-gradient-to-b from-[#e8c97b] to-[#cfa95a] px-5 py-3.5 text-sm font-semibold text-[#33250d] shadow-[0_10px_28px_rgba(217,183,111,0.2)] transition-opacity hover:opacity-95"
+          className="hidden md:inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-[var(--gold-strong)] px-5 py-3.5 text-sm font-semibold text-white shadow-sm transition-opacity hover:opacity-90"
         >
-          <WhatsAppIcon className="h-5 w-5 text-[#33250d]" />
+          <WhatsAppIcon className="h-5 w-5 text-white" />
           WhatsApp
         </a>
 
@@ -83,7 +83,7 @@ export function Header() {
         <button
           type="button"
           onClick={() => setMenuOpen((o) => !o)}
-          className="flex h-10 w-10 items-center justify-center rounded-lg text-white/90 transition-colors hover:bg-white/10 hover:text-white md:hidden"
+          className="flex h-10 w-10 items-center justify-center rounded-lg text-neutral-700 transition-colors hover:bg-neutral-100 md:hidden"
           aria-expanded={menuOpen}
           aria-label={menuOpen ? "Fechar menu" : "Abrir menu"}
         >
@@ -96,7 +96,7 @@ export function Header() {
         className={`grid transition-[grid-template-rows] duration-300 ease-out md:hidden ${menuOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]"}`}
         aria-hidden={!menuOpen}
       >
-        <div className="overflow-hidden border-t border-white/[0.08] bg-[rgba(10,10,10,0.98)] backdrop-blur-[8px]">
+        <div className="overflow-hidden border-t border-black/[0.06] bg-white backdrop-blur-[8px]">
           <div className="px-8 pb-6 pt-4">
             <nav className="flex flex-col gap-1" aria-label="Navegação principal">
               {NAV_LINKS.map((link) => (
@@ -104,7 +104,7 @@ export function Header() {
                   key={link.href}
                   href={link.href}
                   onClick={() => setMenuOpen(false)}
-                  className="rounded-lg px-3 py-3 text-[15px] font-normal text-white/90 transition-colors hover:bg-white/5 hover:text-[var(--gold-strong)]"
+                  className="rounded-lg px-3 py-3 text-[15px] font-normal text-neutral-700 transition-colors hover:bg-neutral-50 hover:text-[var(--gold-strong)]"
                 >
                   {link.label}
                 </Link>
@@ -113,9 +113,9 @@ export function Header() {
             <a
               href={WHATSAPP_LINK}
               onClick={() => setMenuOpen(false)}
-              className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-b from-[#e8c97b] to-[#cfa95a] px-5 py-3.5 text-sm font-semibold text-[#33250d] shadow-[0_10px_28px_rgba(217,183,111,0.2)]"
+              className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[var(--gold-strong)] px-5 py-3.5 text-sm font-semibold text-white"
             >
-              <WhatsAppIcon className="h-5 w-5 text-[#33250d]" />
+              <WhatsAppIcon className="h-5 w-5 text-white" />
               WhatsApp
             </a>
           </div>

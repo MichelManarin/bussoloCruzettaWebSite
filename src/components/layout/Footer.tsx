@@ -44,40 +44,40 @@ function FacebookIcon({ className }: { className?: string }) {
 
 export function Footer() {
   return (
-    <footer className="border-t border-white/[0.1] bg-[#0a0a0a]">
+    <footer className="border-t border-black/[0.06] bg-[var(--bg-soft)]">
       <div className="mx-auto max-w-[1200px] px-8 py-14 sm:py-16">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-3 lg:gap-12">
           {/* Coluna 1: Escritório */}
           <div className="text-center lg:text-left">
-            <p className="text-base font-medium text-[var(--gold)] sm:text-lg">
+            <p className="text-base font-medium text-[var(--gold-strong)] sm:text-lg">
               {SITE.name}
             </p>
-            <p className="mt-1 text-sm text-white/90">
+            <p className="mt-1 text-sm text-neutral-700">
               {FOOTER.firmFull}
             </p>
-            <p className="mt-2 text-sm text-white/60">
+            <p className="mt-2 text-sm text-neutral-500">
               {FOOTER.tagline}
             </p>
           </div>
 
           {/* Coluna 2: Endereço */}
           <div className="text-center lg:text-left">
-            <p className="text-xs font-semibold uppercase tracking-wider text-white/50 sm:text-sm">
+            <p className="text-xs font-semibold uppercase tracking-wider text-neutral-500 sm:text-sm">
               Endereço
             </p>
-            <p className="mt-2 text-sm leading-relaxed text-white/80">
+            <p className="mt-2 text-sm leading-relaxed text-neutral-700">
               {FOOTER.address}
             </p>
           </div>
 
           {/* Coluna 3: Contato + redes */}
           <div className="text-center lg:text-left">
-            <p className="text-xs font-semibold uppercase tracking-wider text-white/50 sm:text-sm">
+            <p className="text-xs font-semibold uppercase tracking-wider text-neutral-500 sm:text-sm">
               Contato
             </p>
-            <div className="mt-2 space-y-1.5 text-sm text-white/80">
+            <div className="mt-2 space-y-1.5 text-sm text-neutral-700">
               <p>
-                <span className="text-white/60">WhatsApp: </span>
+                <span className="text-neutral-500">WhatsApp: </span>
                 <a
                   href={FOOTER.whatsAppLink}
                   target="_blank"
@@ -88,7 +88,7 @@ export function Footer() {
                 </a>
               </p>
               <p>
-                <span className="text-white/60">Telefone: </span>
+                <span className="text-neutral-500">Telefone: </span>
                 <a
                   href={FOOTER.phoneLink}
                   className="text-[var(--gold-strong)] underline-offset-2 hover:underline"
@@ -102,7 +102,7 @@ export function Footer() {
                 href={INSTAGRAM.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex h-10 w-10 items-center justify-center rounded-full text-white/70 transition-colors hover:bg-white/10 hover:text-[var(--gold-strong)]"
+                className="flex h-10 w-10 items-center justify-center rounded-full text-neutral-500 transition-colors hover:bg-neutral-200 hover:text-[var(--gold-strong)]"
                 aria-label="Instagram"
               >
                 <InstagramIcon className="h-5 w-5" />
@@ -111,7 +111,7 @@ export function Footer() {
                 href={YOUTUBE.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex h-10 w-10 items-center justify-center rounded-full text-white/70 transition-colors hover:bg-white/10 hover:text-[var(--gold-strong)]"
+                className="flex h-10 w-10 items-center justify-center rounded-full text-neutral-500 transition-colors hover:bg-neutral-200 hover:text-[var(--gold-strong)]"
                 aria-label="YouTube"
               >
                 <YouTubeIcon className="h-5 w-5" />
@@ -120,7 +120,7 @@ export function Footer() {
                 href={FACEBOOK.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex h-10 w-10 items-center justify-center rounded-full text-white/70 transition-colors hover:bg-white/10 hover:text-[var(--gold-strong)]"
+                className="flex h-10 w-10 items-center justify-center rounded-full text-neutral-500 transition-colors hover:bg-neutral-200 hover:text-[var(--gold-strong)]"
                 aria-label="Facebook"
               >
                 <FacebookIcon className="h-5 w-5" />
@@ -130,13 +130,13 @@ export function Footer() {
         </div>
 
         {/* Linha inferior: copyright + Voltar ao topo */}
-        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/[0.08] pt-8 sm:flex-row">
-          <p className="text-sm text-white/60">
+        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-black/[0.06] pt-8 sm:flex-row">
+          <p className="text-sm text-neutral-500">
             © {currentYear} {SITE.name}. Todos os direitos reservados.
           </p>
           <Link
             href="#"
-            className="text-sm text-white/70 underline-offset-4 hover:text-[var(--gold-strong)] hover:underline"
+            className="text-sm text-neutral-600 underline-offset-4 hover:text-[var(--gold-strong)] hover:underline"
           >
             Voltar ao topo
           </Link>
@@ -144,14 +144,13 @@ export function Footer() {
       </div>
 
       {/* Seção de referência / créditos do desenvolvedor */}
-      <div className="border-t border-white/[0.08] bg-[#060606] px-4 py-4">
-        <div className="mx-auto max-w-[1200px] text-center text-xs text-white/50 sm:text-sm">
+      <div className="border-t border-black/[0.06] bg-white px-4 py-4">
+        <div className="mx-auto max-w-[1200px] text-center text-xs text-neutral-500 sm:text-sm">
           <p>
-            Desenvolvido por {FOOTER_CREDITS.developedBy} | CNPJ{" "}
-            {FOOTER_CREDITS.cnpj} |{" "}
+            Desenvolvido por {FOOTER_CREDITS.developedBy} 9290|{" "}
             <a
               href={`mailto:${FOOTER_CREDITS.email}`}
-              className="text-white/60 underline-offset-2 hover:text-[var(--gold-strong)] hover:underline"
+              className="text-neutral-600 underline-offset-2 hover:text-[var(--gold-strong)] hover:underline"
             >
               {FOOTER_CREDITS.email}
             </a>

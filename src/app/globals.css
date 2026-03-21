@@ -1,15 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --background: #050505;
-  --foreground: #ffffff;
-  --bg-soft: rgba(17, 17, 17, 0.72);
-  --gold: #d9b76f;
-  --gold-strong: #f0cf84;
-  --gold-dark: #9a7a3a;
-  --text: #ffffff;
-  --text-soft: rgba(255, 255, 255, 0.82);
-  --line: rgba(255, 255, 255, 0.06);
+  --background: #ffffff;
+  --foreground: #1a1a1a;
+  --bg-soft: #f8f8f8;
+  --gold: #b8956b;
+  --gold-strong: #9a7b4f;
+  --gold-dark: #7a6340;
+  --text: #1a1a1a;
+  --text-soft: rgba(26, 26, 26, 0.78);
+  --line: rgba(0, 0, 0, 0.08);
 }
 
 @theme inline {
@@ -22,21 +22,19 @@
 }
 
 body {
-  background: #000;
+  background: var(--background);
   color: var(--text);
   font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 }
 
-/* Hero: imagem de fundo fica no componente; gradientes por cima */
+/* Hero: fundo claro, overlay suave */
 .hero-bg-gradients {
   position: absolute;
   inset: 0;
   z-index: 0;
   pointer-events: none;
   background:
-    radial-gradient(circle at 68% 28%, rgba(231, 196, 120, 0.18), transparent 18%),
-    radial-gradient(circle at 74% 40%, rgba(255, 213, 128, 0.08), transparent 24%),
-    linear-gradient(90deg, rgba(0,0,0,0.94) 0%, rgba(0,0,0,0.84) 45%, rgba(0,0,0,0.55) 68%, rgba(0,0,0,0.78) 100%);
+    linear-gradient(135deg, rgba(255,255,255,0.92) 0%, rgba(248,248,248,0.88) 50%, rgba(255,255,255,0.85) 100%);
 }
 
 .hero-overlay {
@@ -44,22 +42,12 @@ body {
   inset: 0;
   pointer-events: none;
   background:
-    linear-gradient(to bottom, rgba(0,0,0,0.28), rgba(0,0,0,0.6)),
-    linear-gradient(to right, rgba(0,0,0,0.78) 0%, rgba(0,0,0,0.52) 45%, rgba(0,0,0,0.2) 100%);
+    linear-gradient(to right, rgba(255,255,255,0.75) 0%, rgba(255,255,255,0.4) 50%, rgba(255,255,255,0.1) 100%);
 }
 
 .hero-lines::before,
 .hero-lines::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  opacity: 0.22;
-  background-image:
-    linear-gradient(135deg, transparent 0%, transparent 48%, rgba(255,255,255,0.07) 49%, transparent 50%),
-    linear-gradient(135deg, transparent 0%, transparent 62%, rgba(255,255,255,0.05) 63%, transparent 64%),
-    linear-gradient(135deg, transparent 0%, transparent 76%, rgba(255,255,255,0.04) 77%, transparent 78%);
-  background-size: 320px 320px, 420px 420px, 520px 520px;
-  background-position: left bottom, left bottom, left bottom;
+  display: none;
 }
 
 /* Depoimentos: marquee suave */
